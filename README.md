@@ -2,6 +2,18 @@
 
 A Python-based tool that uses ngrok to generate a public URL.
 
+## ⚠️ Educational Use Only
+
+ChoklateBom is an educational cybersecurity demonstration created to help understand phishing techniques and improve security awareness.
+
+**Safety guidelines:**
+- For authorized educational demonstrations only.
+- Do not use against unsuspecting individuals.
+- Do not collect real credentials or sensitive information.
+- Use fictional test accounts and controlled environments.
+
+This project is not intended for credential theft, impersonation, or unauthorized access.
+
 ## 📋 Requirements
 
 Before running this project, make sure you have:
