@@ -1,0 +1,8 @@
+# ChoklateBom - Python Dependencies
+
+# No third-party Python packages required.
+# Python standard library is included with Python.
+
+# External requirement:
+# ngrok must be installed separately.
+# https://ngrok.com/download
